@@ -9,7 +9,7 @@ dist/
 work/
 truth/
 ckpt/
-figures/
+/figures/
 data/sft/*.jsonl
 data/generated/
 .env
