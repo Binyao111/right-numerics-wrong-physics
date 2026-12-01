@@ -1,7 +1,13 @@
 # Verified Numerics from Natural Language
 
 Code and data for *Verified Numerics from Natural Language: Teaching a Small Language Model to Write
-Groundwater-Flow Solvers* (B. Guo and H. Du, University of Minnesota), submitted to ICCS 2027.
+Groundwater-Flow Solvers* (B. Guo and H. Du, University of Minnesota), submitted.
+
+![From an English problem statement to a verified finite-volume solver](docs/figures/example.png)
+
+*A training problem in plain English (a), the start of its programmatically rendered solver (b), the head field it
+computes (c), and the two-grid check (d). The correct scheme converges at order 2.00 and is kept; arithmetic face
+averaging (order 1.00) and a flipped source sign (order 0.00, error 2.7) are rejected.*
 
 A small open model learns to write correct solvers from plain-English problem statements when it is trained on
 cheap, programmatically generated and numerically verified data. For two-dimensional steady Darcy flow with
@@ -14,6 +20,68 @@ local pass of about 1000 tokens. Minimal pairs that change one physical fact in 
 trained model still misreads: it solves both problems of 45% of pairs. Replacing a quarter of the training problems
 by paraphrases and minimal pairs raises this to 87% with no loss of test accuracy. Corrupted training targets show
 which generator errors the verifier must catch.
+
+## Results
+
+Strict pass@1 (%) on test-ID and test-OOD (200 problems each; OOD problems combine features never seen together in
+training), paraphrased OOD (154) and 30 hand-written problems, with mean generated tokens on test-ID. ID and OOD of
+the fine-tuned code model are the mean over three seeds; the other fine-tuned entries are seed 0.
+
+| Model | Setting | ID | OOD | Paraphrased OOD | Hand-written | Tokens |
+|---|---|---:|---:|---:|---:|---:|
+| Qwen3-8B | code, 0-shot | 0.0 | 0.0 | 0.0 | – | 2585 |
+| Qwen3-8B | code, 2-shot | 73.5 | 66.5 | 39.6 | 43.3 | 1194 |
+| Qwen3-32B | code, 2-shot | 75.5 | 66.5 | 57.8 | 63.3 | 1184 |
+| GPT-6.2 Sol | code, 2-shot | 100.0 | 99.5 | 99.4 | 93.3 | 1110 |
+| Qwen3-8B | code, fine-tuned on 2000 verified solvers | 99.7 | 99.8 | 94.8 | 70.0 | 1039 |
+| Qwen3-8B | + paraphrases and minimal pairs | 99.5 | 100.0 | 97.4 | 66.7 | 1139 |
+
+Acceptance rates of the verifier and of common checks on 2000 correct runs and 1857 runs of single-bug mutants:
+
+| Acceptance rule | Correct runs rejected (%) | Mutants accepted (%) |
+|---|---:|---:|
+| Program runs | 0.0 | 100.0 |
+| Residual of the reference operator | 0.0 | 97.0 |
+| Global mass balance | 0.0 | 94.2 |
+| Fixed error tolerance 1e-2 | 0.6 | 10.3 |
+| Two grids, error and observed order (this work) | 0.0 | 0.5 |
+
+PSGB, 350 minimal pairs in seven categories: percentage of pairs where the model solves both the original and the
+edited problem (CC), seed 0.
+
+| Training data | Sign | Flux | BC type | Units | Spatial | Math | Compose | All |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Verified solvers | 4 | 4 | 98 | 24 | 38 | 96 | 58 | 46 |
+| + paraphrases | 80 | 84 | 100 | 26 | 70 | 96 | 82 | 77 |
+| + paraphrases and minimal pairs | 96 | 78 | 100 | 72 | 72 | 96 | 96 | 87 |
+| GPT-6.2 Sol, 2-shot specification | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+
+## Figures
+
+![Pipeline](docs/figures/pipeline.png)
+
+*Problems are generated on five axes and rendered as English prompts. The model either writes a Python solver or a
+JSON specification that a verified solver executes, and every answer goes through the two-grid verifier.*
+
+![Conductivity fields, boundary conditions and reference heads](docs/figures/domains.png)
+
+*Conductivity (top) and reference head with Darcy streamlines (bottom) for two in-distribution and two
+out-of-distribution test problems.*
+
+![Grid convergence of correct and mutant schemes](docs/figures/convergence.png)
+
+*Error against grid size on one layered test problem. The correct scheme converges at second order, three
+discretisation mutants at first order, and the flipped source sign converges to a solution 41% away from the truth.*
+
+![PSGB minimal pairs](docs/figures/psgb_pairs.png)
+
+*Three PSGB pairs. For each edit, the reference head of the original and edited problem and the solution of the
+model fine-tuned on verified solvers alone. Its solver for the edited statement reproduces the original problem.*
+
+![Corrupted training targets](docs/figures/corrupted_targets.png)
+
+*pass@1 after replacing part of the 4000 training targets by failing solvers. Mixed errors (top) barely move the
+result; one systematic error repeated across targets (bottom) is learned.*
 
 The repository contains:
 
@@ -137,14 +205,14 @@ stops at a configurable spend cap. Generations are verified with `physllm.evalua
 ## Citation
 
 B. Guo and H. Du. Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow
-Solvers. Submitted to ICCS 2027.
+Solvers. Submitted.
 
 ```bibtex
 @unpublished{guo2027verifiednumerics,
   title  = {Verified Numerics from Natural Language: Teaching a Small Language Model to Write
             Groundwater-Flow Solvers},
   author = {Guo, Binyao and Du, Honghui},
-  note   = {Submitted to the International Conference on Computational Science (ICCS 2027)},
+  note   = {Submitted},
   year   = {2027}
 }
 ```
