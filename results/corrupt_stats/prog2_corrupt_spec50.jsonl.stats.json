@@ -1,0 +1,16 @@
+{
+ "rows": 4000,
+ "corrupted": 2000,
+ "level": 50,
+ "type": "spec",
+ "by_corruption": {
+  "k_scale": 428,
+  "dirichlet_as_noflow": 373,
+  "swap_sides": 282,
+  "head_scale": 461,
+  "src_sign": 318,
+  "flux_sign": 138
+ },
+ "median_err_var": 1.8515980554413076,
+ "skipped": {}
+}

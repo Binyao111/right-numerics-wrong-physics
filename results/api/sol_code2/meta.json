@@ -1,0 +1,18 @@
+{
+ "model": "sol",
+ "config": {
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "in": 2.0,
+  "out": 10.0,
+  "params": {}
+ },
+ "setting": "code2",
+ "task": "code",
+ "max_tokens": 16384,
+ "rows": 430,
+ "cost": 8.6579,
+ "in_tokens": 1728578,
+ "out_tokens": 520071,
+ "errors": 0
+}

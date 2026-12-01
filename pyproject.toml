@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physllm"
+version = "0.1.0"
+description = "Verified Darcy-flow solver generation with language models: data, verifier, PSGB and evaluation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "sympy"]
+
+[project.optional-dependencies]
+gpu = ["vllm>=0.10", "torch", "transformers", "trl", "peft", "datasets", "accelerate"]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,14 @@
+# core (problems, solver, verifier, analysis, figures)
+numpy
+scipy
+sympy
+matplotlib
+pytest
+# generation and training (GPU)
+# vllm>=0.10
+# torch
+# transformers
+# trl
+# peft
+# datasets
+# accelerate

@@ -1,0 +1,15 @@
+{
+ "rows": 4000,
+ "corrupted": 200,
+ "level": 5,
+ "type": "num",
+ "by_corruption": {
+  "node_grid": 52,
+  "dir_full": 66,
+  "dir_center": 62,
+  "arith": 8,
+  "facek": 12
+ },
+ "median_err_var": 0.021954404056749706,
+ "skipped": {}
+}

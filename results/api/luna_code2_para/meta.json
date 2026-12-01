@@ -1,0 +1,18 @@
+{
+ "model": "luna",
+ "config": {
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "in": 0.1,
+  "out": 0.5,
+  "params": {}
+ },
+ "setting": "code2",
+ "task": "code",
+ "max_tokens": 16384,
+ "rows": 345,
+ "cost": 0.4437,
+ "in_tokens": 1405111,
+ "out_tokens": 606305,
+ "errors": 0
+}

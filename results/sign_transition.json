@@ -1,0 +1,381 @@
+{
+ "_train_source_sign": {
+  "-1": 550,
+  "0": 423,
+  "1": 1027
+ },
+ "psgb_base_fewshot_robust": {
+  "cf": {
+   "unparsed": 41,
+   "gold=-1/+1 pred=-1/+1": 7,
+   "n": 9,
+   "same_pred_sign": 0,
+   "both_correct": 9,
+   "o_correct": 9,
+   "second_correct": 9,
+   "gold=+1/-1 pred=+1/-1": 2
+  },
+  "inv": {
+   "unparsed": 41,
+   "gold=-1/-1 pred=-1/-1": 7,
+   "n": 9,
+   "same_pred_sign": 9,
+   "both_correct": 9,
+   "o_correct": 9,
+   "second_correct": 9,
+   "gold=+1/+1 pred=+1/+1": 2
+  }
+ },
+ "psgb_base_spec_fewshot": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 16,
+   "n": 50,
+   "same_pred_sign": 26,
+   "both_correct": 24,
+   "o_correct": 34,
+   "second_correct": 40,
+   "gold=-1/+1 pred=-1/+1": 14,
+   "gold=+1/-1 pred=+1/-1": 10,
+   "gold=+1/-1 pred=+1/+1": 10
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 16,
+   "n": 50,
+   "same_pred_sign": 49,
+   "both_correct": 33,
+   "o_correct": 34,
+   "second_correct": 33,
+   "gold=-1/-1 pred=-1/-1": 14,
+   "gold=+1/+1 pred=+1/+1": 19,
+   "gold=+1/+1 pred=+1/-1": 1
+  }
+ },
+ "psgb_q32b_fewshot_robust": {
+  "cf": {
+   "unparsed": 14,
+   "gold=-1/+1 pred=-1/+1": 19,
+   "n": 36,
+   "same_pred_sign": 0,
+   "both_correct": 36,
+   "o_correct": 36,
+   "second_correct": 36,
+   "gold=+1/-1 pred=+1/-1": 17
+  },
+  "inv": {
+   "unparsed": 10,
+   "gold=-1/-1 pred=-1/-1": 19,
+   "n": 40,
+   "same_pred_sign": 38,
+   "both_correct": 38,
+   "o_correct": 40,
+   "second_correct": 38,
+   "gold=+1/+1 pred=+1/+1": 19,
+   "gold=-1/-1 pred=-1/+1": 2
+  }
+ },
+ "psgb_q32b_spec_fewshot": {
+  "cf": {
+   "gold=-1/+1 pred=-1/+1": 28,
+   "n": 50,
+   "same_pred_sign": 2,
+   "both_correct": 48,
+   "o_correct": 48,
+   "second_correct": 50,
+   "gold=+1/-1 pred=+1/-1": 20,
+   "gold=-1/+1 pred=+1/+1": 2
+  },
+  "inv": {
+   "gold=-1/-1 pred=-1/-1": 27,
+   "n": 50,
+   "same_pred_sign": 47,
+   "both_correct": 47,
+   "o_correct": 48,
+   "second_correct": 49,
+   "gold=+1/+1 pred=+1/+1": 20,
+   "gold=-1/-1 pred=+1/-1": 2,
+   "gold=-1/-1 pred=-1/+1": 1
+  }
+ },
+ "psgb_sft_cfaug": {
+  "cf": {
+   "gold=-1/+1 pred=-1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 0,
+   "both_correct": 50,
+   "o_correct": 50,
+   "second_correct": 50,
+   "gold=+1/-1 pred=+1/-1": 20
+  },
+  "inv": {
+   "gold=-1/-1 pred=-1/-1": 30,
+   "n": 50,
+   "same_pred_sign": 46,
+   "both_correct": 46,
+   "o_correct": 50,
+   "second_correct": 46,
+   "gold=+1/+1 pred=+1/+1": 16,
+   "gold=+1/+1 pred=+1/+0": 1,
+   "gold=+1/+1 pred=+1/-1": 3
+  }
+ },
+ "psgb_sft_corrupt_num50": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 50,
+   "both_correct": 0,
+   "o_correct": 20,
+   "second_correct": 30,
+   "gold=+1/-1 pred=+1/+1": 20
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 50,
+   "both_correct": 20,
+   "o_correct": 20,
+   "second_correct": 20,
+   "gold=+1/+1 pred=+1/+1": 20
+  }
+ },
+ "psgb_sft_corrupt_num50_dir_center": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 49,
+   "both_correct": 1,
+   "o_correct": 20,
+   "second_correct": 31,
+   "gold=+1/-1 pred=+1/+1": 19,
+   "gold=+1/-1 pred=+1/-1": 1
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 25,
+   "n": 50,
+   "same_pred_sign": 45,
+   "both_correct": 20,
+   "o_correct": 20,
+   "second_correct": 25,
+   "gold=+1/+1 pred=+1/+1": 20,
+   "gold=-1/-1 pred=+1/-1": 5
+  }
+ },
+ "psgb_sft_corrupt_spec50": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 50,
+   "both_correct": 0,
+   "o_correct": 20,
+   "second_correct": 30,
+   "gold=+1/-1 pred=+1/+1": 20
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 27,
+   "n": 50,
+   "same_pred_sign": 47,
+   "both_correct": 20,
+   "o_correct": 20,
+   "second_correct": 23,
+   "gold=-1/-1 pred=+1/-1": 3,
+   "gold=+1/+1 pred=+1/+1": 20
+  }
+ },
+ "psgb_sft_corrupt_spec50_src_sign": {
+  "cf": {
+   "gold=-1/+1 pred=-1/-1": 8,
+   "n": 50,
+   "same_pred_sign": 39,
+   "both_correct": 11,
+   "o_correct": 29,
+   "second_correct": 32,
+   "gold=-1/+1 pred=+1/+1": 16,
+   "gold=+1/-1 pred=+1/+1": 10,
+   "gold=-1/+1 pred=-1/+1": 6,
+   "gold=+1/-1 pred=-1/-1": 5,
+   "gold=+1/-1 pred=+1/-1": 5
+  },
+  "inv": {
+   "gold=-1/-1 pred=-1/-1": 13,
+   "n": 50,
+   "same_pred_sign": 29,
+   "both_correct": 23,
+   "o_correct": 29,
+   "second_correct": 38,
+   "gold=-1/-1 pred=+1/-1": 15,
+   "gold=+1/+1 pred=+1/+1": 10,
+   "gold=-1/-1 pred=+1/+1": 1,
+   "gold=-1/-1 pred=-1/+1": 1,
+   "gold=+1/+1 pred=-1/-1": 5,
+   "gold=+1/+1 pred=+1/-1": 5
+  }
+ },
+ "psgb_sft_paraaug": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 5,
+   "n": 50,
+   "same_pred_sign": 8,
+   "both_correct": 42,
+   "o_correct": 45,
+   "second_correct": 47,
+   "gold=-1/+1 pred=-1/+1": 25,
+   "gold=+1/-1 pred=+1/-1": 17,
+   "gold=+1/-1 pred=+1/+1": 3
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 3,
+   "n": 50,
+   "same_pred_sign": 45,
+   "both_correct": 42,
+   "o_correct": 45,
+   "second_correct": 44,
+   "gold=-1/-1 pred=-1/-1": 22,
+   "gold=+1/+1 pred=+1/+1": 20,
+   "gold=-1/-1 pred=+1/-1": 2,
+   "gold=-1/-1 pred=-1/+1": 3
+  }
+ },
+ "psgb_sft_prog2_s0": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 29,
+   "n": 50,
+   "same_pred_sign": 48,
+   "both_correct": 2,
+   "o_correct": 21,
+   "second_correct": 31,
+   "gold=+1/-1 pred=+1/+1": 19,
+   "gold=-1/+1 pred=-1/+1": 1,
+   "gold=+1/-1 pred=+1/-1": 1
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 24,
+   "n": 50,
+   "same_pred_sign": 44,
+   "both_correct": 20,
+   "o_correct": 21,
+   "second_correct": 25,
+   "gold=-1/-1 pred=+1/-1": 5,
+   "gold=+1/+1 pred=+1/+1": 20,
+   "gold=-1/-1 pred=-1/+1": 1
+  }
+ },
+ "psgb_sft_prog2_s1": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 49,
+   "both_correct": 1,
+   "o_correct": 20,
+   "second_correct": 31,
+   "gold=+1/-1 pred=+1/+1": 19,
+   "gold=+1/-1 pred=+1/-1": 1
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 29,
+   "n": 50,
+   "same_pred_sign": 49,
+   "both_correct": 20,
+   "o_correct": 20,
+   "second_correct": 21,
+   "gold=+1/+1 pred=+1/+1": 20,
+   "gold=-1/-1 pred=+1/-1": 1
+  }
+ },
+ "psgb_sft_prog2_s2": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 30,
+   "n": 50,
+   "same_pred_sign": 50,
+   "both_correct": 0,
+   "o_correct": 20,
+   "second_correct": 30,
+   "gold=+1/-1 pred=+1/+1": 20
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 26,
+   "n": 50,
+   "same_pred_sign": 46,
+   "both_correct": 20,
+   "o_correct": 20,
+   "second_correct": 24,
+   "gold=-1/-1 pred=+1/-1": 4,
+   "gold=+1/+1 pred=+1/+1": 20
+  }
+ },
+ "psgb_sft_spec_s0": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 15,
+   "n": 50,
+   "same_pred_sign": 25,
+   "both_correct": 25,
+   "o_correct": 35,
+   "second_correct": 40,
+   "gold=+1/-1 pred=+1/-1": 10,
+   "gold=-1/+1 pred=-1/+1": 15,
+   "gold=+1/-1 pred=+1/+1": 10
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 10,
+   "n": 50,
+   "same_pred_sign": 39,
+   "both_correct": 29,
+   "o_correct": 35,
+   "second_correct": 34,
+   "gold=-1/-1 pred=+1/-1": 5,
+   "gold=+1/+1 pred=+1/+1": 16,
+   "gold=-1/-1 pred=-1/-1": 13,
+   "gold=+1/+1 pred=+1/-1": 4,
+   "gold=-1/-1 pred=-1/+1": 2
+  }
+ },
+ "psgb_sft_spec_s1": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 19,
+   "n": 50,
+   "same_pred_sign": 32,
+   "both_correct": 18,
+   "o_correct": 31,
+   "second_correct": 37,
+   "gold=+1/-1 pred=+1/+1": 13,
+   "gold=-1/+1 pred=-1/+1": 11,
+   "gold=+1/-1 pred=+1/-1": 7
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 16,
+   "n": 50,
+   "same_pred_sign": 43,
+   "both_correct": 27,
+   "o_correct": 31,
+   "second_correct": 30,
+   "gold=-1/-1 pred=+1/-1": 3,
+   "gold=+1/+1 pred=+1/+1": 16,
+   "gold=-1/-1 pred=-1/-1": 11,
+   "gold=+1/+1 pred=+1/-1": 4
+  }
+ },
+ "psgb_sft_spec_s2": {
+  "cf": {
+   "gold=-1/+1 pred=+1/+1": 19,
+   "n": 50,
+   "same_pred_sign": 33,
+   "both_correct": 17,
+   "o_correct": 31,
+   "second_correct": 36,
+   "gold=+1/-1 pred=+1/+1": 14,
+   "gold=-1/+1 pred=-1/+1": 11,
+   "gold=+1/-1 pred=+1/-1": 6
+  },
+  "inv": {
+   "gold=-1/-1 pred=+1/+1": 16,
+   "n": 50,
+   "same_pred_sign": 43,
+   "both_correct": 27,
+   "o_correct": 31,
+   "second_correct": 30,
+   "gold=-1/-1 pred=+1/-1": 3,
+   "gold=+1/+1 pred=+1/+1": 16,
+   "gold=-1/-1 pred=-1/-1": 11,
+   "gold=+1/+1 pred=+1/-1": 4
+  }
+ }
+}

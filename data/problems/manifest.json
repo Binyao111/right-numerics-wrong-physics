@@ -1,0 +1,162 @@
+{
+ "version": "v1",
+ "splits": {
+  "test_id": {
+   "n": 200,
+   "sha1": "f44a052ed3f46933ffcdd805863949e87160dc54",
+   "seed": 3000,
+   "by_axis": {
+    "mode": {
+     "reference": 130,
+     "mms": 70
+    },
+    "k": {
+     "const": 57,
+     "aniso": 39,
+     "smooth": 69,
+     "inclusion": 19,
+     "layered": 16
+    },
+    "src": {
+     "recharge": 34,
+     "mms": 70,
+     "wells": 30,
+     "none": 37,
+     "smooth": 29
+    },
+    "bc": {
+     "mixed_flux": 67,
+     "dirichlet_all": 87,
+     "dirichlet_noflow": 46
+    },
+    "dom": {
+     "unit": 104,
+     "rect": 96
+    }
+   },
+   "n_family_combos": 81,
+   "generation_stats": {
+    "drawn": 493,
+    "not_salient": 293,
+    "family_given_up": 3
+   }
+  },
+  "test_ood": {
+   "n": 200,
+   "sha1": "ff806138ed2273a5eb9362d6698613362fd9f685",
+   "seed": 4000,
+   "by_axis": {
+    "mode": {
+     "reference": 147,
+     "mms": 53
+    },
+    "k": {
+     "aniso": 96,
+     "layered": 66,
+     "inclusion": 38
+    },
+    "src": {
+     "none": 23,
+     "wells": 64,
+     "recharge": 33,
+     "mms": 53,
+     "smooth": 27
+    },
+    "bc": {
+     "mixed_flux": 128,
+     "dirichlet_all": 36,
+     "dirichlet_noflow": 36
+    },
+    "dom": {
+     "rect": 132,
+     "unit": 68
+    }
+   },
+   "n_family_combos": 28,
+   "generation_stats": {
+    "drawn": 303,
+    "not_salient": 103
+   }
+  },
+  "val": {
+   "n": 150,
+   "sha1": "579af79d2d5313373e0b93314b4c68ff04d5fd9c",
+   "seed": 2000,
+   "by_axis": {
+    "mode": {
+     "reference": 92,
+     "mms": 58
+    },
+    "k": {
+     "inclusion": 23,
+     "const": 49,
+     "smooth": 38,
+     "layered": 11,
+     "aniso": 29
+    },
+    "src": {
+     "recharge": 17,
+     "smooth": 33,
+     "mms": 58,
+     "wells": 18,
+     "none": 24
+    },
+    "bc": {
+     "dirichlet_all": 72,
+     "dirichlet_noflow": 28,
+     "mixed_flux": 50
+    },
+    "dom": {
+     "unit": 80,
+     "rect": 70
+    }
+   },
+   "n_family_combos": 65,
+   "generation_stats": {
+    "drawn": 328,
+    "not_salient": 178,
+    "family_given_up": 2
+   }
+  },
+  "train": {
+   "n": 2000,
+   "sha1": "7766dd9e59401b8c806fc6f705953470ddd06f19",
+   "seed": 1000,
+   "by_axis": {
+    "mode": {
+     "reference": 1250,
+     "mms": 750
+    },
+    "k": {
+     "aniso": 388,
+     "const": 579,
+     "layered": 172,
+     "inclusion": 238,
+     "smooth": 623
+    },
+    "src": {
+     "recharge": 346,
+     "mms": 750,
+     "wells": 271,
+     "none": 304,
+     "smooth": 329
+    },
+    "bc": {
+     "dirichlet_all": 932,
+     "mixed_flux": 618,
+     "dirichlet_noflow": 450
+    },
+    "dom": {
+     "rect": 911,
+     "unit": 1089
+    }
+   },
+   "n_family_combos": 100,
+   "generation_stats": {
+    "drawn": 4727,
+    "not_salient": 2727,
+    "family_given_up": 26
+   }
+  }
+ }
+}

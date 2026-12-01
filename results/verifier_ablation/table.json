@@ -1,0 +1,266 @@
+{
+ "table": [
+  {
+   "rule": "Execution only",
+   "family": "execution",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 1857,
+   "fa_rate": 1.0
+  },
+  {
+   "rule": "Fixed tolerance, e_64 <= 1e-2",
+   "family": "fixed",
+   "n_correct": 2000,
+   "false_reject": 12,
+   "fr_rate": 0.006,
+   "n_mutant": 1857,
+   "false_accept": 191,
+   "fa_rate": 0.10285406569736133
+  },
+  {
+   "rule": "Fixed tolerance, e_64 <= 1e-3",
+   "family": "fixed",
+   "n_correct": 2000,
+   "false_reject": 216,
+   "fr_rate": 0.108,
+   "n_mutant": 1857,
+   "false_accept": 5,
+   "fa_rate": 0.0026925148088314485
+  },
+  {
+   "rule": "Single grid, e_64 <= 10 s_64",
+   "family": "single",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 111,
+   "fa_rate": 0.05977382875605816
+  },
+  {
+   "rule": "Single grid, e_64 <= 1.5 s_64",
+   "family": "single",
+   "n_correct": 2000,
+   "false_reject": 12,
+   "fr_rate": 0.006,
+   "n_mutant": 1857,
+   "false_accept": 10,
+   "fa_rate": 0.005385029617662897
+  },
+  {
+   "rule": "Two grids, e_k <= 10 s_k",
+   "family": "two",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 111,
+   "fa_rate": 0.05977382875605816
+  },
+  {
+   "rule": "Convergence order only",
+   "family": "order",
+   "n_correct": 2000,
+   "false_reject": 33,
+   "fr_rate": 0.0165,
+   "n_mutant": 1857,
+   "false_accept": 41,
+   "fa_rate": 0.02207862143241788
+  },
+  {
+   "rule": "Two grids + convergence (ours)",
+   "family": "ours",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 10,
+   "fa_rate": 0.005385029617662897
+  },
+  {
+   "rule": "Reference-operator residual (threshold = max over correct)",
+   "family": "physics",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 1801,
+   "fa_rate": 0.9698438341410878
+  },
+  {
+   "rule": "Boundary residual (threshold = max over correct)",
+   "family": "physics",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 1749,
+   "fa_rate": 0.9418416801292407
+  },
+  {
+   "rule": "Global mass balance (threshold = max over correct)",
+   "family": "physics",
+   "n_correct": 2000,
+   "false_reject": 0,
+   "fr_rate": 0.0,
+   "n_mutant": 1857,
+   "false_accept": 1750,
+   "fa_rate": 0.942380183091007
+  }
+ ],
+ "accepted_by_bug": {
+  "Execution only": {
+   "dir_full": 398,
+   "src_sign": 341,
+   "node_grid": 369,
+   "dir_center": 397,
+   "facek": 97,
+   "arith": 97,
+   "flux_sign": 158
+  },
+  "Fixed tolerance, e_64 <= 1e-2": {
+   "dir_full": 48,
+   "src_sign": 0,
+   "node_grid": 59,
+   "dir_center": 44,
+   "facek": 17,
+   "arith": 23,
+   "flux_sign": 0
+  },
+  "Fixed tolerance, e_64 <= 1e-3": {
+   "dir_full": 0,
+   "src_sign": 0,
+   "node_grid": 5,
+   "dir_center": 0,
+   "facek": 0,
+   "arith": 0,
+   "flux_sign": 0
+  },
+  "Single grid, e_64 <= 10 s_64": {
+   "dir_full": 27,
+   "src_sign": 0,
+   "node_grid": 15,
+   "dir_center": 26,
+   "facek": 20,
+   "arith": 23,
+   "flux_sign": 0
+  },
+  "Single grid, e_64 <= 1.5 s_64": {
+   "dir_full": 5,
+   "src_sign": 0,
+   "node_grid": 1,
+   "dir_center": 4,
+   "facek": 0,
+   "arith": 0,
+   "flux_sign": 0
+  },
+  "Two grids, e_k <= 10 s_k": {
+   "dir_full": 27,
+   "src_sign": 0,
+   "node_grid": 15,
+   "dir_center": 26,
+   "facek": 20,
+   "arith": 23,
+   "flux_sign": 0
+  },
+  "Convergence order only": {
+   "dir_full": 10,
+   "src_sign": 0,
+   "node_grid": 1,
+   "dir_center": 10,
+   "facek": 9,
+   "arith": 9,
+   "flux_sign": 2
+  },
+  "Two grids + convergence (ours)": {
+   "dir_full": 5,
+   "src_sign": 0,
+   "node_grid": 1,
+   "dir_center": 4,
+   "facek": 0,
+   "arith": 0,
+   "flux_sign": 0
+  },
+  "Reference-operator residual (threshold = max over correct)": {
+   "dir_full": 386,
+   "src_sign": 330,
+   "node_grid": 365,
+   "dir_center": 385,
+   "facek": 92,
+   "arith": 92,
+   "flux_sign": 151
+  },
+  "Boundary residual (threshold = max over correct)": {
+   "dir_full": 349,
+   "src_sign": 340,
+   "node_grid": 362,
+   "dir_center": 347,
+   "facek": 97,
+   "arith": 97,
+   "flux_sign": 157
+  },
+  "Global mass balance (threshold = max over correct)": {
+   "dir_full": 373,
+   "src_sign": 299,
+   "node_grid": 369,
+   "dir_center": 373,
+   "facek": 97,
+   "arith": 97,
+   "flux_sign": 142
+  }
+ },
+ "rejected_correct_by_style": {
+  "Execution only": {},
+  "Fixed tolerance, e_64 <= 1e-2": {
+   "vector": 3,
+   "ghost": 3,
+   "dirquad": 3,
+   "loop": 3
+  },
+  "Fixed tolerance, e_64 <= 1e-3": {
+   "vector": 53,
+   "ghost": 53,
+   "dirquad": 49,
+   "sub2": 8,
+   "loop": 53
+  },
+  "Single grid, e_64 <= 10 s_64": {},
+  "Single grid, e_64 <= 1.5 s_64": {
+   "dirquad": 12
+  },
+  "Two grids, e_k <= 10 s_k": {},
+  "Convergence order only": {
+   "dirquad": 13,
+   "sub2": 20
+  },
+  "Two grids + convergence (ours)": {},
+  "Reference-operator residual (threshold = max over correct)": {},
+  "Boundary residual (threshold = max over correct)": {},
+  "Global mass balance (threshold = max over correct)": {}
+ },
+ "n_by_bug": {
+  "dir_full": 398,
+  "src_sign": 341,
+  "node_grid": 369,
+  "dir_center": 397,
+  "facek": 97,
+  "arith": 97,
+  "flux_sign": 158
+ },
+ "thresholds": {
+  "residual_rel": 0.0872061459375097,
+  "bc_violation": 0.06954412932656243,
+  "mass_balance_err": 0.010211031893357864
+ },
+ "caught_only_by_convergence_clause": 101,
+ "caught_only_by_convergence_clause_by_bug": {
+  "node_grid": 14,
+  "arith": 23,
+  "facek": 20,
+  "dir_center": 22,
+  "dir_full": 22
+ }
+}

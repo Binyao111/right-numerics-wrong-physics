@@ -1,0 +1,235 @@
+{
+ "n": 30,
+ "styles": [
+  "vector",
+  "loop",
+  "ghost",
+  "dirquad",
+  "sub2"
+ ],
+ "pass_by_style": {
+  "vector": 30,
+  "loop": 30,
+  "ghost": 30,
+  "dirquad": 30,
+  "sub2": 30
+ },
+ "failures": [],
+ "salience": {
+  "test_hand-03": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.13702103832603144
+   }
+  },
+  "test_hand-02": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.19706902654893296
+   }
+  },
+  "test_hand-14": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.6445711985766677
+   }
+  },
+  "test_hand-04": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.1274204574804331
+   }
+  },
+  "test_hand-23": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.2882615958656285
+   }
+  },
+  "test_hand-11": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.999999999999999,
+    "source": 1.9189673265584672
+   }
+  },
+  "test_hand-26": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.30615348775966367
+   }
+  },
+  "test_hand-20": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.059612912796008236,
+    "source": 0.11439523189652531
+   }
+  },
+  "test_hand-27": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 1.0,
+    "source": 1.4710004378071262
+   }
+  },
+  "test_hand-15": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 1.0,
+    "source": 1.8149911521470707
+   }
+  },
+  "test_hand-05": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.9858437421834788,
+    "source": 1.3954073922023775
+   }
+  },
+  "test_hand-00": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 1.0000000000000002,
+    "source": 1.918967326559078
+   }
+  },
+  "test_hand-01": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.7537532434530986,
+    "source": 1.8480024770543937
+   }
+  },
+  "test_hand-08": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.11076647102640103,
+    "flux_bc": 1.9679129249311231
+   }
+  },
+  "test_hand-21": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 1.0,
+    "source": 1.7101620163336821
+   }
+  },
+  "test_hand-25": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.3956202160021574,
+    "source": 0.12825149733587785,
+    "heterogeneity": 0.09988222640169066
+   }
+  },
+  "test_hand-28": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.3221219233804719,
+    "flux_bc": 0.04532830629886724
+   }
+  },
+  "test_hand-13": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.28941569203067813,
+    "heterogeneity": 0.4422729463068524
+   }
+  },
+  "test_hand-22": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.11565768535017674,
+    "flux_bc": 1.9856276612938784
+   }
+  },
+  "test_hand-09": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.40326650441303785,
+    "source": 3.832999634184509,
+    "flux_bc": 1.2209115504791568
+   }
+  },
+  "test_hand-19": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.24954170447256757,
+    "source": 2.451734029810624
+   }
+  },
+  "test_hand-12": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.4839465515180334,
+    "flux_bc": 1.4363231075229161
+   }
+  },
+  "test_hand-07": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.8819913742020602,
+    "source": 1.8675712817886252
+   }
+  },
+  "test_hand-18": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.2303379542389975,
+    "heterogeneity": 0.2970450021815346,
+    "interface": 0.012888944072044762
+   }
+  },
+  "test_hand-24": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.3420631678544527,
+    "source": 2.2973517589923635,
+    "heterogeneity": 0.6720494409616504,
+    "interface": 0.04497400731834544
+   }
+  },
+  "test_hand-06": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.8965344754105387,
+    "source": 1.000000000000014,
+    "anisotropy": 0.5579731278112386
+   }
+  },
+  "test_hand-29": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.6542056805155839,
+    "source": 1.8289331222835146
+   }
+  },
+  "test_hand-17": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.9539795803028681,
+    "source": 1.4511071563475457,
+    "heterogeneity": 1.2372943136189885,
+    "interface": 0.07317920106779381
+   }
+  },
+  "test_hand-10": {
+   "ok": false,
+   "effects": {
+    "nonlinearity": 0.0592509891640663,
+    "flux_bc": 0.12571232322523668,
+    "heterogeneity": 0.047031126225240055,
+    "interface": 0.003936779350358321
+   }
+  },
+  "test_hand-16": {
+   "ok": true,
+   "effects": {
+    "nonlinearity": 0.16344518960284699,
+    "flux_bc": 0.27228268093370717,
+    "anisotropy": 0.21664002281195238
+   }
+  }
+ }
+}

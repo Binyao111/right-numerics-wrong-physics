@@ -1,0 +1,18 @@
+{
+ "code_sft": {
+  "rows": 4000,
+  "epochs": 1,
+  "prompt_tok_mean": 282.2685,
+  "resp_tok_mean": 1106.09375,
+  "resp_tok_total_seen": 4424375,
+  "prompt_tok_total_seen": 1129074
+ },
+ "spec_sft": {
+  "rows": 2000,
+  "epochs": 2,
+  "prompt_tok_mean": 282.2685,
+  "resp_tok_mean": 269.658,
+  "resp_tok_total_seen": 1078632,
+  "prompt_tok_total_seen": 1129074
+ }
+}

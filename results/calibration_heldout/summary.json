@@ -1,0 +1,98 @@
+{
+ "facek": {
+  "n": 150,
+  "pass": 116,
+  "ok": 150,
+  "relevant": 34,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "src_sign": {
+  "n": 150,
+  "pass": 24,
+  "ok": 150,
+  "relevant": 126,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "vector": {
+  "n": 150,
+  "pass": 150,
+  "ok": 150,
+  "relevant": 0,
+  "relevant_pass": 0,
+  "max_ratio": 1.0
+ },
+ "ghost": {
+  "n": 150,
+  "pass": 150,
+  "ok": 150,
+  "relevant": 0,
+  "relevant_pass": 0,
+  "max_ratio": 1.0000034351181266
+ },
+ "dirquad": {
+  "n": 150,
+  "pass": 150,
+  "ok": 150,
+  "relevant": 0,
+  "relevant_pass": 0,
+  "max_ratio": 2.6761611267470937
+ },
+ "node_grid": {
+  "n": 150,
+  "pass": 7,
+  "ok": 150,
+  "relevant": 143,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "arith": {
+  "n": 150,
+  "pass": 116,
+  "ok": 150,
+  "relevant": 34,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "dir_center": {
+  "n": 150,
+  "pass": 1,
+  "ok": 150,
+  "relevant": 149,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "flux_sign": {
+  "n": 150,
+  "pass": 92,
+  "ok": 150,
+  "relevant": 58,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "dir_full": {
+  "n": 150,
+  "pass": 1,
+  "ok": 150,
+  "relevant": 149,
+  "relevant_pass": 0,
+  "max_ratio": 0.0
+ },
+ "sub2": {
+  "n": 150,
+  "pass": 150,
+  "ok": 150,
+  "relevant": 0,
+  "relevant_pass": 0,
+  "max_ratio": 0.9742779092741944
+ },
+ "loop": {
+  "n": 150,
+  "pass": 150,
+  "ok": 150,
+  "relevant": 0,
+  "relevant_pass": 0,
+  "max_ratio": 1.0000032946345854
+ }
+}

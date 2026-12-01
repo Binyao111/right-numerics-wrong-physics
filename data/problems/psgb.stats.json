@@ -1,0 +1,21 @@
+{
+ "kept_per_cat": {
+  "sign": 50,
+  "flux": 50,
+  "bctype": 50,
+  "units": 50,
+  "spatial": 50,
+  "math": 50,
+  "compose": 50
+ },
+ "rows": 1050,
+ "candidates": {
+  "bctype/valid": 64,
+  "compose/valid": 64,
+  "flux/valid": 64,
+  "math/valid": 64,
+  "sign/valid": 64,
+  "spatial/valid": 64,
+  "units/valid": 64
+ }
+}

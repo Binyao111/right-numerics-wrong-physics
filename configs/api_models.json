@@ -1,0 +1,10 @@
+{
+ "_note": "List prices in USD per 1M tokens (output includes reasoning/thinking tokens), checked 2026-11-29 on the provider pricing pages; where sources disagreed the higher price is used so the spend cap is conservative. Gemini 3.8 Flash doubles on 2027-01-01. Model IDs are checked with `api_baselines.py models` before the pilot.",
+ "models": {
+  "haiku":  {"provider": "anthropic", "model": "claude-haiku-5-5",  "in": 0.10, "out": 0.50, "params": {"temperature": 0}},
+  "luna":   {"provider": "openai",    "model": "gpt-6-luna",        "in": 0.10, "out": 0.50, "params": {}},
+  "flash":  {"provider": "gemini",    "model": "gemini-3.8-flash",  "in": 0.75, "out": 3.75, "params": {"temperature": 0}},
+  "sonnet": {"provider": "anthropic", "model": "claude-sonnet-5-5", "in": 2.00, "out": 10.00, "params": {"temperature": 0}},
+  "sol":    {"provider": "openai",    "model": "gpt-6.2-sol",       "in": 2.00, "out": 10.00, "params": {}}
+ }
+}
