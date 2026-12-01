@@ -1,7 +1,19 @@
-# Right Numerics, Wrong Physics
+# Verified Numerics from Natural Language
 
-Code and data for *Right Numerics, Wrong Physics: Language Models Trained on Verified Synthetic Solvers Learn the
-Scheme but Misread the Problem* (B. Guo and H. Du, University of Minnesota).
+Code and data for *Verified Numerics from Natural Language: Teaching a Small Language Model to Write
+Groundwater-Flow Solvers* (B. Guo and H. Du, University of Minnesota), submitted to ICCS 2027.
+
+A small open model learns to write correct solvers from plain-English problem statements when it is trained on
+cheap, programmatically generated and numerically verified data. For two-dimensional steady Darcy flow with
+heterogeneous and anisotropic conductivity, wells and mixed boundary conditions, a generator produces problems with
+second-order finite-volume solvers, and a convergence verifier runs every solver on two grids and checks its error
+and observed order. On 2000 correct and 1857 mutant runs the verifier rejects no correct solver and accepts 0.5% of
+mutants, where execution and mass-balance checks accept over 94%. Qwen3-8B fine-tuned on 2000 verified solvers
+passes 99.7% of in-distribution and 99.8% of held-out-combination test problems, level with GPT-6.2 Sol, in one
+local pass of about 1000 tokens. Minimal pairs that change one physical fact in the wording (PSGB) show what the
+trained model still misreads: it solves both problems of 45% of pairs. Replacing a quarter of the training problems
+by paraphrases and minimal pairs raises this to 87% with no loss of test accuracy. Corrupted training targets show
+which generator errors the verifier must catch.
 
 The repository contains:
 
@@ -124,12 +136,16 @@ stops at a configurable spend cap. Generations are verified with `physllm.evalua
 
 ## Citation
 
+B. Guo and H. Du. Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow
+Solvers. Submitted to ICCS 2027.
+
 ```bibtex
-@inproceedings{guo2027rightnumerics,
-  title     = {Right Numerics, Wrong Physics: Language Models Trained on Verified Synthetic Solvers Learn the
-               Scheme but Misread the Problem},
-  author    = {Guo, Binyao and Du, Honghui},
-  year      = {2027}
+@unpublished{guo2027verifiednumerics,
+  title  = {Verified Numerics from Natural Language: Teaching a Small Language Model to Write
+            Groundwater-Flow Solvers},
+  author = {Guo, Binyao and Du, Honghui},
+  note   = {Submitted to the International Conference on Computational Science (ICCS 2027)},
+  year   = {2027}
 }
 ```
 
